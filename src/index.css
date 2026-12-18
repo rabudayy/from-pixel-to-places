@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Georgia", ui-serif, serif;
+  --font-mono: "Courier New", ui-monospace, monospace;
+
+  --color-brand-bg: #0c0c0c;
+  --color-brand-fg: #e8e4de;
+  --color-brand-charcoal: #1e1e1e;
+  --color-brand-rose: #d9a3a9;
+  --color-brand-burgundy: #8b1e1e;
+  --color-brand-burgundy-dark: #4a0e0e;
+  --color-brand-muted-white: rgba(232, 228, 222, 0.1);
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-brand-fg font-sans antialiased selection:bg-brand-burgundy selection:text-white;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-serif tracking-tight font-light;
+  }
+}
+
+.panel-glass {
+  background: rgba(30, 30, 30, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(232, 228, 222, 0.1);
+}
+
+.architectural-grid {
+  background-image: radial-gradient(circle, rgba(232, 228, 222, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.border-subtle {
+  @apply border-brand-fg/5;
+}
